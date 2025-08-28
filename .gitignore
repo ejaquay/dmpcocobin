@@ -1,0 +1,8 @@
+# Ignore all to exclude binaries
+*
+
+# Unignore all files with extensions
+!*.*
+
+# Ignore exe
+*.exe
